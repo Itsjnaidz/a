@@ -8,3 +8,9 @@ ReactDOM.createRoot(document.getElementById("root")).render(
     <App />
   </React.StrictMode>
 );
+
+
+// cd ite101-final-starter
+// npm install
+// npm run build
+// npm run preview
